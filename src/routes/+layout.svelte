@@ -1,7 +1,7 @@
 <script lang="ts">
-	import '$lib/styles/global.css';
-	import Navbar from '$lib/editor/Navbar.svelte';
-	import { mockupStore } from '$lib/contexts/store.svelte';
+	import '#lib/styles/global.css';
+	import Navbar from '#lib/editor/Navbar.svelte';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
 	import { onMount } from 'svelte';
 
 	let { children } = $props();

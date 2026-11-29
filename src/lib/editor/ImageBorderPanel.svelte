@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { mockupStore } from '$lib/contexts/store.svelte';
-	import { extractDominantColor } from '$lib/utils';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
+	import { extractDominantColor } from '#lib/utils.ts';
 	import DotsSixVerticalIcon from 'phosphor-svelte/lib/DotsSixVerticalIcon';
 	import ArrowCounterClockwiseIcon from 'phosphor-svelte/lib/ArrowCounterClockwiseIcon';
 	import MagicWandIcon from 'phosphor-svelte/lib/MagicWandIcon';
-	import Button from '$lib/components/Button.svelte';
-	import Slider from '$lib/components/Slider.svelte';
-	import Switch from '$lib/components/Switch.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import Slider from '#lib/components/Slider.svelte';
+	import Switch from '#lib/components/Switch.svelte';
 	import { XIcon } from 'phosphor-svelte';
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 
 	const { onClose } = $props();
 

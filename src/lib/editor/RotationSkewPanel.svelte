@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { mockupStore } from '$lib/contexts/store.svelte';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
 
 	import DotsSixVerticalIcon from 'phosphor-svelte/lib/DotsSixVerticalIcon';
 	import ArrowCounterClockwiseIcon from 'phosphor-svelte/lib/ArrowCounterClockwiseIcon';
@@ -8,10 +8,10 @@
 	import ArrowsClockwiseIcon from 'phosphor-svelte/lib/ArrowsClockwiseIcon';
 	import CubeIcon from 'phosphor-svelte/lib/CubeIcon';
 	import ArrowUpIcon from 'phosphor-svelte/lib/ArrowUpIcon';
-	import Button from '$lib/components/Button.svelte';
-	import Slider from '$lib/components/Slider.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import Slider from '#lib/components/Slider.svelte';
 	import { XIcon } from 'phosphor-svelte';
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 
 	const { onClose } = $props();
 

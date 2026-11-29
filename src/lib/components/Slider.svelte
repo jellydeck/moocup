@@ -3,9 +3,10 @@
 	import type { WithoutChildren } from 'bits-ui';
 	import type { ComponentProps } from 'svelte';
 
-	type Props = WithoutChildren<ComponentProps<typeof Slider.Root>>;
+	type Props = WithoutChildren<Extract<ComponentProps<typeof Slider.Root>, { type: 'single' }>>;
 
 	let {
+		type,
 		value = $bindable(),
 		ref = $bindable(null),
 		class: className,
@@ -14,11 +15,11 @@
 </script>
 
 <Slider.Root
-	type="single"
+	{type}
 	bind:value
 	bind:ref
 	class="relative flex w-full touch-none items-center select-none {className ?? ''}"
-	{...restProps as any}
+	{...restProps}
 >
 	<span class="relative h-2 w-full grow overflow-hidden rounded-full bg-border">
 		<Slider.Range class="absolute h-full bg-text" />

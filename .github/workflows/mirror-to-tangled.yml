@@ -12,8 +12,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
         with:
-          fetch-depth: 0  # full commit history
-
+          fetch-depth: 0 # full commit history
 
       - name: Start SSH agent and add key
         uses: webfactory/ssh-agent@v0.9.1

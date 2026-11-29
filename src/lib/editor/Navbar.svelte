@@ -9,10 +9,10 @@
 	import GithubLogoIcon from 'phosphor-svelte/lib/GithubLogoIcon';
 	import XLogoIcon from 'phosphor-svelte/lib/XLogoIcon';
 
-	import { mockupStore } from '$lib/contexts/store.svelte';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
 	import html2canvas from 'html2canvas';
-	import upiQR from '$lib/assets/upiQR.png';
-	import Button from '$lib/components/Button.svelte';
+	import upiQR from '#lib/assets/upiQR.png';
+	import Button from '#lib/components/Button.svelte';
 
 	let exportFormat = $state('PNG');
 	let quality = $state('2');

@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { mockupStore } from '$lib/contexts/store.svelte';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
 	import { Checkbox, Label, Tabs } from 'bits-ui';
-	import Slider from '$lib/components/Slider.svelte';
-	import Button from '$lib/components/Button.svelte';
+	import Slider from '#lib/components/Slider.svelte';
+	import Button from '#lib/components/Button.svelte';
 
 	import DotsSixVerticalIcon from 'phosphor-svelte/lib/DotsSixVerticalIcon';
 	import ArrowCounterClockwiseIcon from 'phosphor-svelte/lib/ArrowCounterClockwiseIcon';
 	import CheckFatIcon from 'phosphor-svelte/lib/CheckFatIcon';
 	import XIcon from 'phosphor-svelte/lib/XIcon';
 
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 
 	const { onClose } = $props();
 
@@ -201,7 +201,7 @@
 								style={ball.style}
 								onclick={handleBallClick}
 								aria-label="select position"
-							></Button>
+							/>
 						{/each}
 					</div>
 

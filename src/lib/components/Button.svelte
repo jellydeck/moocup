@@ -2,7 +2,7 @@
 	import { tv } from 'tailwind-variants';
 	import { Button } from 'bits-ui';
 	import type { ComponentProps } from 'svelte';
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.ts';
 
 	const buttonVariants = tv({
 		base: [

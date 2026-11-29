@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { mockupStore } from '$lib/contexts/store.svelte';
-	import Button from '$lib/components/Button.svelte';
-	import { extractDominantColor } from '$lib/utils';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
+	import Button from '#lib/components/Button.svelte';
+	import { extractDominantColor } from '#lib/utils.ts';
 
 	import ImageIcon from 'phosphor-svelte/lib/ImageIcon';
 	import ClipboardIcon from 'phosphor-svelte/lib/ClipboardIcon';
-	import demoImage from '$lib/assets/demo.webp';
+	import demoImage from '#lib/assets/demo.webp';
 	import FloatingBar from './FloatingBar.svelte';
 
 	let fileInputRef = $state<HTMLInputElement | null>(null);

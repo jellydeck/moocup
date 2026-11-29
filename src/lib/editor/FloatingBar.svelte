@@ -1,15 +1,15 @@
 <script lang="ts">
-	import { mockupStore } from '$lib/contexts/store.svelte';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
 	import { Separator, Tabs } from 'bits-ui';
 	import PerspectiveIcon from 'phosphor-svelte/lib/PerspectiveIcon';
 	import ArrowsOutCardinalIcon from 'phosphor-svelte/lib/ArrowsOutCardinalIcon';
 	import SelectionIcon from 'phosphor-svelte/lib/SelectionIcon';
 	import BroomIcon from 'phosphor-svelte/lib/BroomIcon';
-	import Button from '$lib/components/Button.svelte';
+	import Button from '#lib/components/Button.svelte';
 	import RotationSkewPanel from './RotationSkewPanel.svelte';
 	import PositionScalePanel from './PositionScalePanel.svelte';
 	import ImageBorderPanel from './ImageBorderPanel.svelte';
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 
 	let activePanel = $state('');
 	let isMobile = $state(browser ? window.innerWidth < 768 : false);

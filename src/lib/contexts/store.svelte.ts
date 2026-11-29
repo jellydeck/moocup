@@ -1,4 +1,4 @@
-import deepHorizon from '$lib/assets/deep_horizon.webp';
+import deepHorizon from '#lib/assets/deep_horizon.webp';
 const STORE_KEY = 'mockup-store';
 
 // ── tiny IndexedDB helpers (no deps)

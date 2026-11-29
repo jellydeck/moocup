@@ -4,26 +4,26 @@
 	import CaretUpIcon from 'phosphor-svelte/lib/CaretUpIcon';
 	import PlusIcon from 'phosphor-svelte/lib/PlusIcon';
 	import XIcon from 'phosphor-svelte/lib/XIcon';
-	import { mockupStore } from '$lib/contexts/store.svelte';
+	import { mockupStore } from '#lib/contexts/store.svelte.ts';
 
-	import deepHorizon from '$lib/assets/deep_horizon.webp';
-	import oceanGlow from '$lib/assets/ocean_glow.webp';
-	import oceanBreeze from '$lib/assets/ocean_breeze.png';
-	import purpleHaze from '$lib/assets/purple_haze.png';
-	import summerVibes from '$lib/assets/summer_vibes.png';
-	import rainbowDreams from '$lib/assets/rainbow_dreams.png';
-	import neonHeat from '$lib/assets/neon_heat.webp';
-	import purpleMagic from '$lib/assets/purple_magic.png';
-	import sunsetGlow from '$lib/assets/sunset_glow.png';
-	import warmEmbrace from '$lib/assets/warm_embrace.png';
-	import cosmicNight from '$lib/assets/cosmic_night.webp';
-	import mintBreeze from '$lib/assets/mint_breeze.webp';
-	import neonMidnight from '$lib/assets/neon_midnight.webp';
-	import monochrome from '$lib/assets/monochrome.png';
-	import arcticPulse from '$lib/assets/arctic_pulse.webp';
-	import moltenDusk from '$lib/assets/molten_dusk.webp';
-	import twilightEmber from '$lib/assets/twilight_ember.webp';
-	import Button from '$lib/components/Button.svelte';
+	import deepHorizon from '#lib/assets/deep_horizon.webp';
+	import oceanGlow from '#lib/assets/ocean_glow.webp';
+	import oceanBreeze from '#lib/assets/ocean_breeze.png';
+	import purpleHaze from '#lib/assets/purple_haze.png';
+	import summerVibes from '#lib/assets/summer_vibes.png';
+	import rainbowDreams from '#lib/assets/rainbow_dreams.png';
+	import neonHeat from '#lib/assets/neon_heat.webp';
+	import purpleMagic from '#lib/assets/purple_magic.png';
+	import sunsetGlow from '#lib/assets/sunset_glow.png';
+	import warmEmbrace from '#lib/assets/warm_embrace.png';
+	import cosmicNight from '#lib/assets/cosmic_night.webp';
+	import mintBreeze from '#lib/assets/mint_breeze.webp';
+	import neonMidnight from '#lib/assets/neon_midnight.webp';
+	import monochrome from '#lib/assets/monochrome.png';
+	import arcticPulse from '#lib/assets/arctic_pulse.webp';
+	import moltenDusk from '#lib/assets/molten_dusk.webp';
+	import twilightEmber from '#lib/assets/twilight_ember.webp';
+	import Button from '#lib/components/Button.svelte';
 
 	interface GradientPreset {
 		name: string;
@@ -149,8 +149,8 @@
 				<span
 					class="absolute top-1 left-1 flex gap-1 rounded bg-pine px-2 py-1 text-xs font-medium text-white"
 				>
-					<PlusIcon size={14} weight="bold" /> Custom Background</span
-				>
+					<PlusIcon size={14} weight="bold" /> Custom Background
+				</span>
 			</button>
 
 			<!-- preset backgrounds -->
